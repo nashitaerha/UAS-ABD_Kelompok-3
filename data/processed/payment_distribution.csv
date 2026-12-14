@@ -1,0 +1,6 @@
+payment_type,payment_method,total_trips,trip_percentage
+0,Flex Fare,139987,4.72
+1,Credit Card,2318414,78.25
+2,Cash,438408,14.8
+3,No Charge,19373,0.65
+4,Dispute,46530,1.57

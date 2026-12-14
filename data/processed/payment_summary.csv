@@ -1,0 +1,6 @@
+payment_type,payment_method,total_trips,total_amount_sum,avg_total_amount,avg_fare_amount,avg_tip_amount,avg_trip_distance,avg_duration_minutes,positive_amount_trips,negative_amount_trips,zero_amount_trips
+0,Flex Fare,139987,3612179.18,25.8,20.0,1.55,2.91,15.91,139974,2,11
+1,Credit Card,2318414,6.548174867E7,28.24,18.54,4.17,3.25,15.65,2318259,29,126
+2,Cash,438408,1.003567261E7,22.89,17.87,0.0,3.26,15.96,430060,8325,23
+3,No Charge,19373,155112.64,8.01,6.02,0.01,2.12,9.59,13569,5733,71
+4,Dispute,46530,80987.89,1.74,1.31,0.04,3.13,12.68,25012,21403,115

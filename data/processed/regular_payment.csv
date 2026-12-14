@@ -1,0 +1,3 @@
+payment_method,total_trips,total_amount_sum,avg_total_amount,avg_fare_amount,avg_tip_amount,avg_trip_distance,avg_duration_minutes
+Cash,438408,1.003567261E7,22.89,17.87,0.0,3.26,15.96
+Credit Card,2318414,6.548174867E7,28.24,18.54,4.17,3.25,15.65

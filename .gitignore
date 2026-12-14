@@ -1,0 +1,58 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Hadoop HDFS local storage and metadata
+hdfs/
+namenode-backup/
+datanode-backup/
+datanode-blockpool/
+datanode-VERSION
+namenode-VERSION
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Docker backup
+docker-compose.batch-backup.yml
+
+# Temporary files
+*.log
+*.tmp
+*.bak
+
+# IDE
+.vscode/
+.idea/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Large raw datasets and temporary input
+data/raw/*.parquet
+data/raw/pickup_location.txt
+data/raw/pickup_payment.txt
+
+# Generated streaming events
+data/processed/taxi_events_100k.jsonl
+
+# Output logs
+output/*.txt
+# Local Hadoop environment configuration
+config/hadoop.env

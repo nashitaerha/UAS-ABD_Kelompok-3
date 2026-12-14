@@ -1,0 +1,6 @@
+payment_type,payment_method,total_trips,negative_fare_trips,negative_tip_trips,negative_total_amount_trips,minimum_total_amount,maximum_total_amount
+0,Flex Fare,139987,2066,0,2,-54.13,312.99
+1,Credit Card,2318414,28,24,29,-130.2,689.68
+2,Cash,438408,8207,0,8325,-900.0,2225.3
+3,No Charge,19373,5732,59,5733,-801.0,801.0
+4,Dispute,46530,21403,19,21403,-753.74,753.74

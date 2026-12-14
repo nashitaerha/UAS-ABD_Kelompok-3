@@ -1,0 +1,17 @@
+pickup_borough,day_type,total_trips,total_revenue
+Bronx,Weekday,5545,201933.73
+Bronx,Weekend,1352,44180.65
+Brooklyn,Weekday,19554,655820.43
+Brooklyn,Weekend,5639,170772.18
+EWR,Weekday,219,23231.23
+EWR,Weekend,69,6986.02
+Manhattan,Weekday,1962159,4.45617559E7
+Manhattan,Weekend,683652,1.465409865E7
+N/A,Weekday,1096,103934.38
+N/A,Weekend,413,40509.0
+Queens,Weekday,206525,1.416634625E7
+Queens,Weekend,66189,4454930.79
+Staten Island,Weekday,55,3097.76
+Staten Island,Weekend,16,713.62
+Unknown,Weekday,7627,210595.49
+Unknown,Weekend,2602,66794.91
