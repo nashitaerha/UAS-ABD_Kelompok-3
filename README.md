@@ -1,4 +1,10 @@
-# UAS Analisis Big Data — Kelompok 3
+# UAS Analisis Big Data
+
+Kelas: 2023C
+Kelompok: 3
+Anggota: 1. Aghnia Alya Amarilla    (23031554102)
+         2. Nashita Erha Fitri      (23031554116)
+         3. Muhammad Fahmi Syihab   (23031554218)
 
 **Fleet Allocation & Revenue Intelligence: Pemrosesan dan Analisis Data NYC Yellow Taxi Menggunakan Hadoop, Spark, dan Teknologi Big Data**
 
